@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="product-pane" aria-label="Chatbot demo overview">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 3.25c4.84 0 8.75 3.4 8.75 7.6 0 4.21-3.91 7.61-8.75 7.61-.74 0-1.45-.08-2.14-.23L5.2 20.75l1.06-4.09c-1.87-1.4-3.01-3.46-3.01-5.81 0-4.2 3.91-7.6 8.75-7.6Z" />
+              <path d="M8.7 10.64h.01M12 10.64h.01M15.3 10.64h.01" />
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">Live Demo</p>
+            <h1>Concierge Chat</h1>
+          </div>
+        </div>
+
+        <p class="intro">
+          A polished offline chatbot prototype with guided prompts, typed replies,
+          conversation memory, and a handoff-ready structure for a real AI API.
+        </p>
+
+        <div class="visual-wrap">
+          <img src="chatbot-ambient.png" alt="Abstract assistant conversation visual" />
+        </div>
+
+        <div class="metrics-grid" aria-label="Demo capabilities">
+          <div>
+            <span>4</span>
+            <p>starter journeys</p>
+          </div>
+          <div>
+            <span>0</span>
+            <p>API keys needed</p>
+          </div>
+          <div>
+            <span>100%</span>
+            <p>local demo</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-panel" aria-label="Chatbot">
+        <header class="chat-header">
+          <div class="agent">
+            <div class="agent-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3.5a7.5 7.5 0 0 1 7.5 7.5v2.25a4.25 4.25 0 0 1-4.25 4.25h-.9l-2.35 3-2.35-3h-.9a4.25 4.25 0 0 1-4.25-4.25V11A7.5 7.5 0 0 1 12 3.5Z" />
+                <path d="M8.75 11h.01M12 11h.01M15.25 11h.01" />
+              </svg>
+            </div>
+            <div>
+              <h2>Nova</h2>
+              <p><span class="status-dot"></span> Demo assistant online</p>
+            </div>
+          </div>
+          <button class="icon-button" id="resetButton" type="button" aria-label="Reset chat" title="Reset chat">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 12a8 8 0 1 1-2.34-5.66" />
+              <path d="M20 4v5h-5" />
+            </svg>
+          </button>
+        </header>
+
+        <div class="suggestions" aria-label="Suggested prompts">
+          <button type="button" data-prompt="Help me pick the right support plan.">Pick a plan</button>
+          <button type="button" data-prompt="Summarize the product benefits for an executive.">Executive summary</button>
+          <button type="button" data-prompt="Draft a friendly follow-up email after a demo.">Follow-up email</button>
+          <button type="button" data-prompt="What would you need to connect this to a real AI backend?">API handoff</button>
+        </div>
+
+        <div class="message-list" id="messageList" aria-live="polite"></div>
+
+        <form class="composer" id="chatForm">
+          <label class="sr-only" for="messageInput">Message</label>
+          <textarea id="messageInput" rows="1" placeholder="Ask Nova anything about the demo..."></textarea>
+          <button class="send-button" id="sendButton" type="submit" aria-label="Send message">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4 20-7Z" />
+              <path d="M22 2 11 13" />
+            </svg>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
